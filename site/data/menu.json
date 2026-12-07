@@ -1,0 +1,262 @@
+{
+ "_megjegyzes": "Árak a 2023-as étlapról, a tulajjal egyeztetendők. Táblázatból is jöhet (oldal.json tablazat_csv).",
+ "kategoriak": [
+  {
+   "nev": [
+    "Hidegtálak",
+    "Kalte Platten",
+    "Cold platters"
+   ],
+   "tetelek": [
+    {
+     "nev": [
+      "Cézár tál",
+      "Cézár-Platte",
+      "Cézár platter"
+     ],
+     "leiras": [
+      "disznósajt, bácskai májas hurka, csécsi szalonna, füstölt húsos kolbász, soproni kenőmájas",
+      "Presswurst, Batschkaer Leberwurst, Csécser Speck, geräucherte Fleischwurst, Ödenburger Leberaufstrich",
+      "brawn, Bácska liver sausage, Csécs bacon, smoked meat sausage, Sopron liver spread"
+     ],
+     "ar": "4540"
+    },
+    {
+     "nev": [
+      "Vincellér tál",
+      "Winzerplatte",
+      "Vintner’s platter"
+     ],
+     "leiras": [
+      "füstölt sonka, bauernschinken, füstölt húsos kolbász",
+      "Räucherschinken, Bauernschinken, geräucherte Fleischwurst",
+      "smoked ham, Bauernschinken, smoked meat sausage"
+     ],
+     "ar": "4540"
+    },
+    {
+     "nev": [
+      "Ínyenc tál",
+      "Feinschmeckerplatte",
+      "Gourmet platter"
+     ],
+     "leiras": [
+      "füstölt sajt, füstölt sonka, füstölt-főtt marhanyelv",
+      "Räucherkäse, Räucherschinken, geräucherte gekochte Rinderzunge",
+      "smoked cheese, smoked ham, smoked and boiled beef tongue"
+     ],
+     "ar": "5460"
+    },
+    {
+     "nev": [
+      "Sajtválogatás",
+      "Käseauswahl",
+      "Cheese selection"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "5800"
+    },
+    {
+     "nev": [
+      "Füstölt sonka válogatás",
+      "Räucherschinken-Auswahl",
+      "Smoked ham selection"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "5350"
+    },
+    {
+     "nev": [
+      "Kétszemélyes tál",
+      "Platte für zwei",
+      "Platter for two"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "8900"
+    }
+   ]
+  },
+  {
+   "nev": [
+    "Egy fajtából",
+    "Einzeln",
+    "Single plates"
+   ],
+   "tetelek": [
+    {
+     "nev": [
+      "Disznósajt",
+      "Presswurst",
+      "Brawn"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "3050"
+    },
+    {
+     "nev": [
+      "Soproni kenőmájas",
+      "Ödenburger Leberaufstrich",
+      "Sopron liver spread"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "3050"
+    },
+    {
+     "nev": [
+      "Bácskai májas hurka",
+      "Batschkaer Leberwurst",
+      "Bácska liver sausage"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "3050"
+    },
+    {
+     "nev": [
+      "Csécsi szalonna",
+      "Csécser Speck",
+      "Csécs bacon"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "3050"
+    },
+    {
+     "nev": [
+      "Füstölt húsos kolbász",
+      "Geräucherte Fleischwurst",
+      "Smoked meat sausage"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "3900"
+    },
+    {
+     "nev": [
+      "Füstölt-főtt marhanyelv",
+      "Geräucherte gekochte Rinderzunge",
+      "Smoked and boiled beef tongue"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": "4830"
+    }
+   ]
+  },
+  {
+   "nev": [
+    "Borkorcsolya",
+    "Zum Wein",
+    "With the wine"
+   ],
+   "tetelek": [
+    {
+     "nev": [
+      "Zsíros, májas vagy tepertőkrémes kenyér",
+      "Brot mit Schmalz, Leber- oder Grammelaufstrich",
+      "Bread with lard, liver or crackling spread"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": ""
+    }
+   ]
+  },
+  {
+   "nev": [
+    "Sör és pálinka",
+    "Bier und Pálinka",
+    "Beer and pálinka"
+   ],
+   "tetelek": [
+    {
+     "nev": [
+      "Soproni Klasszikus",
+      "Soproni Klasszikus",
+      "Soproni Klasszikus"
+     ],
+     "leiras": [
+      "csapolt",
+      "vom Fass",
+      "on tap"
+     ],
+     "ar": ""
+    },
+    {
+     "nev": [
+      "Soproni Óvatos Duhaj IPA",
+      "Soproni Óvatos Duhaj IPA",
+      "Soproni Óvatos Duhaj IPA"
+     ],
+     "leiras": [
+      "csapolt",
+      "vom Fass",
+      "on tap"
+     ],
+     "ar": ""
+    },
+    {
+     "nev": [
+      "Mort Subite",
+      "Mort Subite",
+      "Mort Subite"
+     ],
+     "leiras": [
+      "",
+      "",
+      ""
+     ],
+     "ar": ""
+    },
+    {
+     "nev": [
+      "Szicsek pálinkák",
+      "Szicsek Pálinka",
+      "Szicsek pálinka"
+     ],
+     "leiras": [
+      "a ház pálinkája: prémium Irsai Olivér",
+      "Hauspálinka: Premium Irsai Olivér",
+      "house pálinka: premium Irsai Olivér"
+     ],
+     "ar": ""
+    }
+   ]
+  }
+ ]
+}

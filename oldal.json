@@ -1,0 +1,119 @@
+{
+  "_megjegyzes": "Minden új oldalnál ezt töltsd ki, aztán: python3 eszkozok/beallit.py. Üres mező = a jogi oldalon narancs [kitöltendő] jelölés, és az élesítő szkript megáll.",
+  "nev": "Cézár Pince",
+  "rovid": "cezar",
+  "cim": "9400 Sopron, Hátsókapu 2.",
+  "schema_tipus": "BarOrPub",
+  "_schema_megjegyzes": "Google-nek: CafeOrCoffeeShop, Restaurant, BarOrPub, Winery, Bakery, LocalBusiness, HealthClub, Store...",
+  "koordinata": [
+    47.683978,
+    16.591117
+  ],
+  "arkategoria": "$$",
+  "profilok": [
+    "https://www.facebook.com/cezar.pince",
+    "https://www.instagram.com/cezarpincesopron/"
+  ],
+  "megosztas_kep": "img/megosztas.jpg",
+  "szin": "#22382c",
+  "telefon": "+36 99 311 337",
+  "email_publikus": "",
+  "netlify": "https://cezar-pince-sopron.netlify.app",
+  "domain": "",
+  "nyelvek": [
+    "hu",
+    "de",
+    "en"
+  ],
+  "uzemelteto": {
+    "nev": "",
+    "tipus": "egyeni",
+    "szekhely": "",
+    "nyilv": "",
+    "adoszam": "",
+    "email": ""
+  },
+  "funkciok": {
+    "telefonos_foglalas": true,
+    "email_kapcsolat": false,
+    "urlap": false,
+    "terkep_kattintasra": true,
+    "google_tablazat_menu": true,
+    "decap_cms": false,
+    "analitika": false,
+    "beagyazas_kattintasra": true
+  },
+  "kulso_linkek": [
+    "Google Térkép",
+    "Facebook",
+    "Instagram",
+    "Fortepan"
+  ],
+  "fotok": {
+    "hu": "A mai fotók a Cézár Pince és vendégei képei (Google Térkép, a régi cezarpince.hu). Az 1965-ös fotók: Fortepan / Bauer Sándor, CC BY-SA 3.0.",
+    "de": "Die heutigen Fotos stammen vom Cézár Pince und seinen Gästen (Google Maps, die alte Website cezarpince.hu). Die Fotos von 1965: Fortepan / Bauer Sándor, CC BY-SA 3.0.",
+    "en": "Today’s photos are from Cézár Pince and its guests (Google Maps, the old cezarpince.hu website). The 1965 photos: Fortepan / Bauer Sándor, CC BY-SA 3.0."
+  },
+  "foglalas_megorzes": {
+    "hu": "a foglalás napját követő 30 napig",
+    "de": "bis 30 Tage nach dem Tag der Reservierung",
+    "en": "until 30 days after the day of the booking"
+  },
+  "hatalyos": [
+    "2026. november 30.",
+    "30. November 2026",
+    "30 November 2026"
+  ],
+  "nyitvatartas": [
+    [
+      "",
+      ""
+    ],
+    [
+      "16:00",
+      "24:00"
+    ],
+    [
+      "16:00",
+      "24:00"
+    ],
+    [
+      "16:00",
+      "24:00"
+    ],
+    [
+      "16:00",
+      "24:00"
+    ],
+    [
+      "16:00",
+      "24:00"
+    ],
+    [
+      "16:00",
+      "24:00"
+    ]
+  ],
+  "kivetelek": {},
+  "_kivetelek_megjegyzes": "ünnepnapok és rendkívüli nyitvatartás: dátum -> [nyit, zár]; üres = zárva",
+  "_nyitvatartas_megjegyzes": "vasárnap az első (JS getDay szerint), üres = zárva; éjfél után zárás: 25:30",
+  "intro": {
+    "be": false,
+    "sor1": "Cézár Pince",
+    "felirat": [
+      "Sopron, Hátsókapu 2.",
+      "Sopron, Hátsókapu 2.",
+      "Sopron, Hátsókapu 2."
+    ]
+  },
+  "tablazat_csv": "",
+  "keszito": {
+    "szoveg": [
+      "Weboldal: kettő",
+      "Website: kettő",
+      "Website: kettő"
+    ],
+    "url": ""
+  },
+  "_keszito_megjegyzes": "lábléc-hivatkozás a stúdióra; üres url = nem jelenik meg"
+}

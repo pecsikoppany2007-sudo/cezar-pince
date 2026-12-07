@@ -1,0 +1,26 @@
+{
+  "name": "alapkeszlet",
+  "private": true,
+  "type": "module",
+  "description": "kett\u0151 st\u00fadi\u00f3 alapk\u00e9szlet: k\u00f6z\u00f6s modulok, jogi oldal gener\u00e1tor, min\u0151s\u00e9gkapu",
+  "scripts": {
+    "beallit": "python3 eszkozok/beallit.py",
+    "szerver": "node teszt/szerver.mjs",
+    "kapu": "node teszt/kapu.mjs",
+    "lighthouse": "node teszt/lighthouse.mjs",
+    "menu-tablazatbol": "node eszkozok/menu-tablazatbol.mjs",
+    "test": "node teszt/kapu.mjs && node teszt/kod.mjs && node teszt/ai-szuro.mjs && node teszt/lighthouse.mjs",
+    "betu": "node eszkozok/betu.mjs",
+    "kepek": "python3 eszkozok/kepek.py",
+    "kod": "node teszt/kod.mjs",
+    "ai-szuro": "node teszt/ai-szuro.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.0",
+    "chrome-launcher": "1.2.2",
+    "lighthouse": "13.5.0",
+    "playwright": "1.63.0",
+    "html-validate": "11.21.1",
+    "impeccable": "4.10.0"
+  }
+}

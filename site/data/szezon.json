@@ -1,0 +1,63 @@
+{
+ "_megjegyzes": "Szezonális sáv a nyitókép alatt. be: false = nem látszik. napok: 0 = vasárnap; tol/ig: csak ebben az idősávban mutatja (üres = egész nap). A tulaj átírhatja.",
+ "tetelek": [
+  {
+   "be": true,
+   "cim": [
+    "Happy hour",
+    "Happy Hour",
+    "Happy hour"
+   ],
+   "szoveg": [
+    "Hétköznap 16 és 18 óra között velős pirítós mellé egy pohár forralt bor.",
+    "Werktags von 16 bis 18 Uhr: zum Markknochen-Toast ein Glas Glühwein.",
+    "Weekdays 4 to 6 pm: a glass of mulled wine with bone marrow toast."
+   ],
+   "napok": [
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "tol": "",
+   "ig": "",
+   "most": [
+    "16:00",
+    "18:00"
+   ]
+  },
+  {
+   "be": true,
+   "cim": [
+    "Télen",
+    "Im Winter",
+    "In winter"
+   ],
+   "szoveg": [
+    "Forralt bor a meleg kemence mellett.",
+    "Glühwein am warmen Ofen.",
+    "Mulled wine by the warm oven."
+   ],
+   "napok": [],
+   "tol": "",
+   "ig": ""
+  },
+  {
+   "be": false,
+   "cim": [
+    "Karácsonyi box",
+    "Weihnachtsbox",
+    "Christmas box"
+   ],
+   "szoveg": [
+    "Rendelésre, telefonon.",
+    "Auf Bestellung, telefonisch.",
+    "To order by phone."
+   ],
+   "napok": [],
+   "tol": "",
+   "ig": ""
+  }
+ ]
+}
